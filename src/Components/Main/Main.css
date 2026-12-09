@@ -1,0 +1,33 @@
+
+.main-container {
+  width: 100%;
+  min-height: 80vh;
+  padding: 25px;
+  box-sizing: border-box;
+  background-color: #F4F6FA;
+}
+
+.main-header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.main-header h4 {
+  color: #25364B;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.main-header p {
+  color: #52657A;
+}
+
+@media (max-width: 600px) {
+  .main-container {
+    padding: 12px;
+  }
+
+  .main-header h4 {
+    font-size: 25px;
+  }
+}

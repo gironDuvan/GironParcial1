@@ -1,0 +1,96 @@
+
+.formulario-incidencia-container {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 25px;
+  box-sizing: border-box;
+}
+
+.formulario-incidencia-paper {
+  padding: 28px;
+  border-radius: 14px !important;
+}
+
+.formulario-incidencia-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  gap: 15px;
+}
+
+.formulario-incidencia-title {
+  color: #25364B;
+  font-weight: 700 !important;
+  margin-bottom: 6px !important;
+}
+
+.formulario-incidencia-icon {
+  font-size: 42px !important;
+  color: #3F608F;
+  background: #EDF2F8;
+  padding: 10px;
+  border-radius: 12px;
+}
+
+.incidencia-sala-info {
+  padding: 18px;
+  background-color: #EDF2F8;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+.incidencia-sala-info h6 {
+  color: #25364B;
+  font-weight: 700;
+  margin-top: 5px;
+}
+
+.incidencia-sala-details {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.incidencia-section-title {
+  color: #3F608F;
+  font-weight: 700 !important;
+  font-size: 16px !important;
+  margin-top: 22px !important;
+  margin-bottom: 5px !important;
+}
+
+.formulario-incidencia-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.formulario-incidencia-actions button {
+  text-transform: none;
+  font-weight: 600;
+  padding: 10px 22px;
+  border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+  .formulario-incidencia-container {
+    padding: 12px;
+  }
+
+  .formulario-incidencia-paper {
+    padding: 18px;
+  }
+
+  .formulario-incidencia-actions {
+    flex-direction: column-reverse;
+  }
+
+  .formulario-incidencia-actions button {
+    width: 100%;
+  }
+}

@@ -1,0 +1,67 @@
+
+.header-app {
+  background: linear-gradient(120deg, #172b4d, #244b78) !important;
+  color: white !important;
+}
+
+.header-toolbar {
+  min-height: 82px;
+  padding: 0 6% !important;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.header-logo {
+  background-color: #ffffff !important;
+  color: #244b78 !important;
+  width: 48px !important;
+  height: 48px !important;
+}
+
+.header-title {
+  font-size: 20px !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.3px;
+}
+
+.header-subtitle {
+  font-size: 12px !important;
+  color: #d5e2f1;
+  margin-top: 3px !important;
+}
+
+.header-chip {
+  color: white !important;
+  border: 1px solid rgba(255,255,255,0.35) !important;
+  background: rgba(255,255,255,0.08) !important;
+}
+
+.header-chip .MuiChip-icon {
+  color: #d5e2f1 !important;
+}
+
+@media (max-width: 600px) {
+  .header-toolbar {
+    padding: 0 16px !important;
+    min-height: 72px;
+  }
+
+  .header-title {
+    font-size: 17px !important;
+  }
+
+  .header-subtitle {
+    font-size: 10px !important;
+  }
+
+  .header-chip {
+    display: none !important;
+  }
+}
